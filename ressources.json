@@ -1287,6 +1287,24 @@
     "bf_formulaire": "6"
   },
   {
+    "bf_titre": "Traversées piétonnes complexes : quels critères d'analyse ? quelles solutions ?",
+    "bf_lien": "https://www.cerema.fr/fr/actualites/traversees-pietonnes-complexes-quels-criteres-analyse",
+    "bf_categorie": "Transitions",
+    "bf_description": "Publié le Lundi 30 novembre 2026 Vélo, marche, accessibilité, Ville et territoires accessibles à tous, Aménagement de la voirie et éclairage public Traversée pétionne complexe Les 28 et 29 mai 2026, la 13e session des ateliers du GT‑Ravi (Groupe technique des Référents accessibilité des villes inclu",
+    "bf_tags": "CEREMA",
+    "bf_type": "Actualite",
+    "bf_formulaire": "actu"
+  },
+  {
+    "bf_titre": "Economies d’énergie dans les bâtiments de l’Etat : un guide issu de l’expérience pour mettre en place des actions sans dépenser",
+    "bf_lien": "https://www.cerema.fr/fr/actualites/economies-energie-batiments-etat-guide-issu-experience",
+    "bf_categorie": "Transitions",
+    "bf_description": "Publié le Lundi 30 novembre 2026 Performances environnementales et énergétiques, Qualité des environnements intérieurs et ventilation Romain Gibert / PUCA (résidence seniors) Lancé fin 2023, le challenge d’économie d’énergie des bâtiments de l’Etat est porté par le Cerema, le Commissariat général au",
+    "bf_tags": "CEREMA",
+    "bf_type": "Actualite",
+    "bf_formulaire": "actu"
+  },
+  {
     "bf_titre": "Des villages aux villes moyennes : passer à l'action pour apaiser l'espace public. retour sur la journée France Mobilités Grand Est du 10 novembre 2026",
     "bf_lien": "https://www.cerema.fr/fr/actualites/villages-aux-villes-moyennes-passer-action-apaiser-espace",
     "bf_categorie": "Transitions",
@@ -1314,20 +1332,11 @@
     "bf_formulaire": "actu"
   },
   {
-    "bf_titre": "Le Cerema accueille une délégation vietnamienne sur la planification territoriale et l’adaptation",
-    "bf_lien": "https://www.cerema.fr/fr/actualites/cerema-accueille-delegation-vietnamienne-planification",
+    "bf_titre": "Démarches participatives citoyennes pour l&#039;évaluation de la qualité des sols (péri-) urbains",
+    "bf_lien": "https://librairie.ademe.fr/urbanisme-territoires-et-sols/9798-demarches-participatives-citoyennes-pour-l-evaluation-de-la-qualite-des-sols-peri-urbains.html",
     "bf_categorie": "Transitions",
-    "bf_description": "Publié le Jeudi 26 novembre 2026 Observation, planification et gestion du littoral et de la mer, Stratégies, résilience et projets de transition délégation vietnamienne Une visite d’étude dans le cadre d’un projet financé par l’Union Européenne pour le renforcement de la gouvernance territoriale au ",
-    "bf_tags": "CEREMA",
-    "bf_type": "Actualite",
-    "bf_formulaire": "actu"
-  },
-  {
-    "bf_titre": "Zones à trafic limité, voies à accès réservé : le Cerema fait le point sur le cadre réglementaire et la mise en oeuvre",
-    "bf_lien": "https://www.cerema.fr/fr/actualites/zones-trafic-limite-voies-acces-reserve-cerema-fait-point",
-    "bf_categorie": "Transitions",
-    "bf_description": "Publié le Jeudi 26 novembre 2026 Sécurité routière, Aménagement de la voirie et éclairage public Voie à accès réservé de Lyon Une voie à accès réservé - Zone à trafic limité (VAR-ZTL) [1] peut se définir comme un secteur urbain ou une rue, dans lequel l’accès et la circulation des véhicules motorisé",
-    "bf_tags": "CEREMA",
+    "bf_description": "&lt;p&gt;&lt;span style=&quot;font-size:11pt;&quot;&gt;&lt;span style=&quot;font-size:10pt;&quot;&gt;Tous en Sol est un projet de sciences et recherches participatives consacré à l’évaluation, à la compréhension et à l’appropriation citoyenne du sujet de la qualité des sols urbains et périurbains. I",
+    "bf_tags": "ADEME - Librairie",
     "bf_type": "Actualite",
     "bf_formulaire": "actu"
   },
@@ -1363,15 +1372,6 @@
     "bf_lien": "https://librairie.ademe.fr/economie-circulaire-et-dechets/9793-evaluation-des-ges-du-fonds-economie-circulaire-de-l-ademe.html",
     "bf_categorie": "Transitions",
     "bf_description": "&lt;p style=&quot;margin-left:38px;&quot;&gt;&lt;span style=&quot;font-size:9pt;&quot;&gt;&lt;span style=&quot;color:#1d1d1b;&quot;&gt; L’ADEME a réalisé une première évaluation de l’impact sur les émissions de gaz à effet de serre (GES) des projets soutenus par son Fonds Économie Circulaire (ECi), ",
-    "bf_tags": "ADEME - Librairie",
-    "bf_type": "Actualite",
-    "bf_formulaire": "actu"
-  },
-  {
-    "bf_titre": "Fiches Rex Plan de Paysage Transition Energétique - Nord (HDF, Normandie, IdF)",
-    "bf_lien": "https://librairie.ademe.fr/changement-climatique/9787-fiches-rex-plan-de-paysage-transition-energetique-nord-hdf-normandie-idf.html",
-    "bf_categorie": "Transitions",
-    "bf_description": "&lt;p&gt;Le plan de paysage est un projet de paysage dans lequel est mise en œuvre une démarche paysagère à l&#039;échelle d&#039;un territoire, souvent une intercommunalité ou une commune. C&#039;est un moment de dialogue constant entre les différents acteurs du territoire pour réfléchir à la trans",
     "bf_tags": "ADEME - Librairie",
     "bf_type": "Actualite",
     "bf_formulaire": "actu"
@@ -1422,46 +1422,46 @@
     "bf_formulaire": "actu"
   },
   {
-    "bf_titre": "Face à une nouvelle flambée de violences contre les maires, le gouvernement mobilise les préfets",
-    "bf_lien": "https://www.banquedesterritoires.fr/face-une-nouvelle-flambee-de-violences-contre-les-maires-le-gouvernement-mobilise-les-prefets?pk_campaign=Flux%20RSS&pk_kwd=2026-11-29&pk_source=Actualit%C3%A9s%20Localtis&pk_medium=RSS",
+    "bf_titre": "Budget 2027 : le Sénat divise par \"plus de deux\" l’effort demandé aux collectivités",
+    "bf_lien": "https://www.banquedesterritoires.fr/budget-2027-le-senat-divise-par-plus-de-deux-leffort-demande-aux-collectivites?pk_campaign=Flux%20RSS&pk_kwd=2026-11-30&pk_source=Actualit%C3%A9s%20Localtis&pk_medium=RSS",
     "bf_categorie": "Finances",
-    "bf_description": "Diffusée quelques jours après l'agression du maire de Mirebeau (Vienne), une circulaire signée par Laurent Nuñez et Françoise Gatel mobilise les préfets face une nouvelle poussée de violence visant les maires en 2026. Une tendance qui dépasse le contexte des élections municipales.",
+    "bf_description": "Après une dizaine de jours de discussions dans l'hémicycle, le Sénat a adopté le 29 novembre le volet \"recettes\" du projet de loi de finances pour 2027, après l'avoir modifié, notamment en ramenant à un peu plus de 2 milliards d'euros l'effort demandé aux collectivités - soit un montant comparable à",
     "bf_tags": "Banque des Territoires",
     "bf_type": "Actualite",
     "bf_formulaire": "actu"
   },
   {
-    "bf_titre": "Congrès et Salon des maires – Quand l'eau irrigue les débats",
-    "bf_lien": "https://www.banquedesterritoires.fr/congres-et-salon-des-maires-quand-leau-irrigue-les-debats?pk_campaign=Flux%20RSS&pk_kwd=2026-11-29&pk_source=Actualit%C3%A9s%20Localtis&pk_medium=RSS",
+    "bf_titre": "Territoires d'électrification : la sortie du gaz prend forme",
+    "bf_lien": "https://www.banquedesterritoires.fr/territoires-delectrification-la-sortie-du-gaz-prend-forme?pk_campaign=Flux%20RSS&pk_kwd=2026-11-30&pk_source=Actualit%C3%A9s%20Localtis&pk_medium=RSS",
     "bf_categorie": "Finances",
-    "bf_description": "A l'aube d'un nouveau mandat municipal et à quelques mois de l'élection présidentielle, la question de la gestion durable des ressources en eau a fait l'objet d'un débat ce 25 novembre au matin au Congrès des maires, suivi l'après-midi d'une présentation par les six agences de l'eau des leviers d'ac",
+    "bf_description": "Si la \"sortie du gaz\", fixée pour 2050, a dans les faits déjà commencé avec la baisse de la consommation et la fuite des consommateurs, le gouvernement entend désormais l'organiser – ou, plus exactement, la faire organiser par les collectivités, avec l'aide des gestionnaires de réseaux et des espace",
     "bf_tags": "Banque des Territoires",
     "bf_type": "Actualite",
     "bf_formulaire": "actu"
   },
   {
-    "bf_titre": "Congrès des maires 2026 – Incendies et autres crises : de l'art, pour le maire, d'être tout à la fois autonome et solidaire",
-    "bf_lien": "https://www.banquedesterritoires.fr/congres-des-maires-2026-incendies-et-autres-crises-de-lart-pour-le-maire-detre-tout-la-fois?pk_campaign=Flux%20RSS&pk_kwd=2026-11-29&pk_source=Actualit%C3%A9s%20Localtis&pk_medium=RSS",
+    "bf_titre": "Vie chère outre-mer : une loi pour encadrer les marges et renforcer les contrôles",
+    "bf_lien": "https://www.banquedesterritoires.fr/vie-chere-outre-mer-une-loi-pour-encadrer-les-marges-et-renforcer-les-controles?pk_campaign=Flux%20RSS&pk_kwd=2026-11-30&pk_source=Actualit%C3%A9s%20Localtis&pk_medium=RSS",
     "bf_categorie": "Finances",
-    "bf_description": "Deux forums du congrès des maires consacrés à la préparation des crises – et singulièrement des incendies, tirant un retour d'expériences de l'été dernier – ont mis en exergue la solitude du maire pendant l'événement, ne pouvant s'appuyer sur un État jugé, au mieux, défaillant. Les deux débats ont e",
+    "bf_description": "Sanctions renforcées contre les entreprises ne publiant pas leurs comptes, encadrement expérimental des marges arrière, contrôle accru des concentrations commerciales : la loi visant à lutter contre la vie chère en outre-mer, publiée au Journal officiel du 28 novembre 2026, étoffe les outils de régu",
     "bf_tags": "Banque des Territoires",
     "bf_type": "Actualite",
     "bf_formulaire": "actu"
   },
   {
-    "bf_titre": "Congrès des maires  – Écoles, crèches, logement… des maires tenaces face aux défis de la transition démographique",
-    "bf_lien": "https://www.banquedesterritoires.fr/congres-des-maires-ecoles-creches-logement-des-maires-tenaces-face-aux-defis-de-la-transition?pk_campaign=Flux%20RSS&pk_kwd=2026-11-29&pk_source=Actualit%C3%A9s%20Localtis&pk_medium=RSS",
+    "bf_titre": "Avec l'Ariane et la DITSP, l'État maintient deux directions pour piloter le numérique",
+    "bf_lien": "https://www.banquedesterritoires.fr/avec-lariane-et-la-ditsp-letat-maintient-deux-directions-pour-piloter-le-numerique?pk_campaign=Flux%20RSS&pk_kwd=2026-11-30&pk_source=Actualit%C3%A9s%20Localtis&pk_medium=RSS",
     "bf_categorie": "Finances",
-    "bf_description": "L'effondrement du nombre de naissances et le vieillissement de la population constituent des défis inédits pour les maires, avec des contextes extrêmement différents d'une commune à l'autre. Ouvrir des crèches pour attirer de jeunes ménages avec enfants, assumer la fermeture de certaines écoles pour",
+    "bf_description": "Les entités créées par deux décrets du 27 novembre 2026 recentrent la stratégie et la technique sur l'autorité de référence de l'intelligence artificielle et du numérique de l'État (Ariane, ex. Dinum) et les usages sur la direction interministérielle de la transformation et des services publics (DIT",
     "bf_tags": "Banque des Territoires",
     "bf_type": "Actualite",
     "bf_formulaire": "actu"
   },
   {
-    "bf_titre": "Congrès des maires – Les maires invités à faire passer la cybersécurité avant l'IA",
-    "bf_lien": "https://www.banquedesterritoires.fr/congres-des-maires-les-maires-invites-faire-passer-la-cybersecurite-avant-lia?pk_campaign=Flux%20RSS&pk_kwd=2026-11-29&pk_source=Actualit%C3%A9s%20Localtis&pk_medium=RSS",
+    "bf_titre": "Congrès des maires – Politique de la ville : malgré les \"raisons d'être pessimiste\", des maires de banlieue toujours combatifs",
+    "bf_lien": "https://www.banquedesterritoires.fr/congres-des-maires-politique-de-la-ville-malgre-les-raisons-detre-pessimiste-des-maires-de-banlieue?pk_campaign=Flux%20RSS&pk_kwd=2026-11-30&pk_source=Actualit%C3%A9s%20Localtis&pk_medium=RSS",
     "bf_categorie": "Finances",
-    "bf_description": "Si l'atelier sur l'intelligence artificielle a fait salle comble, celui sur la cybersécurité était sensiblement dégarni au grand dam des intervenants. La ministre déléguée chargée de l'IA et du numérique, Anne Le Hénanff, a tenté de convaincre les maires de faire de la cybersécurité leur priorité al",
+    "bf_description": "Climat social, hausse de la pauvreté et fragilisation des associations, baisse annoncée de certains crédits de la politique de la ville… les maires de banlieue sont inquiets, même s'ils espèrent au moins pouvoir compter sur une troisième vague de rénovation urbaine. À l'occasion du Congrès des maire",
     "bf_tags": "Banque des Territoires",
     "bf_type": "Actualite",
     "bf_formulaire": "actu"
