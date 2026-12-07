@@ -1287,6 +1287,24 @@
     "bf_formulaire": "6"
   },
   {
+    "bf_titre": "Piscines publiques : économiser l’eau et l’énergie. Guide pratique pour réduire les consommations et maîtriser les coûts",
+    "bf_lien": "https://www.cerema.fr/fr/actualites/piscines-publiques-economiser-eau-energie-guide-pratique",
+    "bf_categorie": "Transitions",
+    "bf_description": "Publié le Lundi 7 décembre 2026 Energies renouvelables terrestres et maritimes, Performances environnementales et énergétiques couverture Les piscines sont les bâtiments publics les plus consommateurs en eau et en énergie pour les collectivités, et souvent vieillissants : dans le contexte de la mise",
+    "bf_tags": "CEREMA",
+    "bf_type": "Actualite",
+    "bf_formulaire": "actu"
+  },
+  {
+    "bf_titre": "Produire et maintenir l’habitat par le renouvellement urbain : Retour sur l'édition Chalonnaise des Rencontres Ligériennes des Acteurs de l’Aménagement",
+    "bf_lien": "https://www.cerema.fr/fr/actualites/produire-maintenir-habitat-renouvellement-urbain-retour",
+    "bf_categorie": "Transitions",
+    "bf_description": "Publié le Lundi 7 décembre 2026 Aménagement durable : revitalisation et renouvellement urbain RLAA Dans un contexte où les opérations de recyclage foncier et de réhabilitation font face à des bilans financiers contraints et à une forte fracture territoriale, les retours d&#039;expérience et analyses",
+    "bf_tags": "CEREMA",
+    "bf_type": "Actualite",
+    "bf_formulaire": "actu"
+  },
+  {
     "bf_titre": "Rendre la mobilité plus sûre : le Cerema élabore le contenu d’une formation en ligne sur la sécurité routière",
     "bf_lien": "https://www.cerema.fr/fr/actualites/rendre-mobilite-plus-sure-cerema-elabore-contenu-formation",
     "bf_categorie": "Transitions",
@@ -1314,64 +1332,46 @@
     "bf_formulaire": "actu"
   },
   {
-    "bf_titre": "INTERVIEW – Accidentalité routière : des données plus accessibles pour éclairer l’action locale, par Manuelle Salathé, Secrétaire générale de l'ONISR",
-    "bf_lien": "https://www.cerema.fr/fr/actualites/interview-accidentalite-routiere-donnees-plus-accessibles",
+    "bf_titre": "Suivi technique, économique et environnemental de 5 installations de méthanisation 2024",
+    "bf_lien": "https://librairie.ademe.fr/economie-circulaire-et-dechets/9823-suivi-technique-economique-et-environnemental-de-5-installations-de-methanisation-2024.html",
     "bf_categorie": "Transitions",
-    "bf_description": "Publié le Jeudi 3 décembre 2026 Sécurité routière Données accidents &amp;nbsp;Manuelle SalathéSecrétaire générale de l&#039;Observatoire National Interministériel de la Sécurité Routière (…) Lire la suite",
-    "bf_tags": "CEREMA",
-    "bf_type": "Actualite",
-    "bf_formulaire": "actu"
-  },
-  {
-    "bf_titre": "Agir pour des villes et territoires accessibles à tous : l'Essentiel pour les collectivités",
-    "bf_lien": "https://www.cerema.fr/fr/actualites/agir-villes-territoires-accessibles-tous-essentiel",
-    "bf_categorie": "Transitions",
-    "bf_description": "Publié le Jeudi 3 décembre 2026 Vélo, marche, accessibilité couverture L&#039;Essentiel &quot;Agir pour des villes et territoires accessibles à tous&quot; s&#039;adresse aux élus des collectivités et à leurs équipes, et les guide dans la réflexion et l&#039;élaboration d&#039;une stratégie de mise e",
-    "bf_tags": "CEREMA",
-    "bf_type": "Actualite",
-    "bf_formulaire": "actu"
-  },
-  {
-    "bf_titre": "Piscines publiques : économiser l&#039;eau et l&#039;énergie - Guide pratique pour réduire les consommations et maîtriser les coûts",
-    "bf_lien": "https://librairie.ademe.fr/batiment/9820-piscines-publiques-economiser-l-eau-et-l-energie-guide-pratique-pour-reduire-les-consommations-et-maitriser-les-couts.html",
-    "bf_categorie": "Transitions",
-    "bf_description": "&lt;p&gt;Ce guide est un outil opérationnel et pragmatique indispensable pour accompagner les maîtres d’ouvrage, élus, gestionnaires et exploitants dans la transition énergétique et environnementale des piscines publiques françaises. Il a vocation à renforcer la place de cet équipement essentiel dan",
+    "bf_description": "&lt;p&gt;&lt;span style=&quot;font-size:12px;&quot;&gt;&lt;span style=&quot;background-color:#FFFFFF;&quot;&gt;&lt;span style=&quot;color:#000000;&quot;&gt;Pour mieux partager les retours d&#039;expérience de la filière méthanisation, l&#039;ADEME a organisé la mise en place de suivis de performance",
     "bf_tags": "ADEME - Librairie",
     "bf_type": "Actualite",
     "bf_formulaire": "actu"
   },
   {
-    "bf_titre": "Bois Énergie : Comment concilier la valorisation d&#039;une ressource locale avec les enjeux climatiques et de la qualité de l&#039;air ?",
-    "bf_lien": "https://librairie.ademe.fr/energies/9816-bois-energie-comment-concilier-la-valorisation-d-une-ressource-locale-avec-les-enjeux-climatiques-et-de-la-qualite-de-l-air-.html",
+    "bf_titre": "Le Programme Territoire Engagé Transition Écologique",
+    "bf_lien": "https://librairie.ademe.fr/air/9822-le-programme-territoire-engage-transition-ecologique.html",
     "bf_categorie": "Transitions",
-    "bf_description": "&lt;p&gt;Le bois, première énergie renouvelable en France, allie avantages économiques (coût réduit, emplois locaux) et écologiques (réduction des énergies fossiles), mais son exploitation et sa combustion soulèvent des défis majeurs : préservation des forêts fragilisées par le climat et réduction d",
+    "bf_description": "&lt;p&gt;Élus, vous souhaitez mieux comprendre le programme Territoire Engagé Transition Écologique (T.E.T.E.) !&lt;br /&gt; Cette brochure vous présente l’essentiel du programme : son offre, ses bénéfices pour votre collectivité et quelques chiffres clés. &lt;br /&gt; Le programme propose une offre",
     "bf_tags": "ADEME - Librairie",
     "bf_type": "Actualite",
     "bf_formulaire": "actu"
   },
   {
-    "bf_titre": "Technical and economic analysis of low-tech industrial sectors in the western mediterranean. Executive summary",
-    "bf_lien": "https://librairie.ademe.fr/societe-et-politiques-publiques/9815-technical-and-economic-analysis-of-low-tech-industrial-sectors-in-the-western-mediterranean-executive-summary.html",
+    "bf_titre": "AVIS de l&#039;ADEME : La neutralité carbone",
+    "bf_lien": "https://librairie.ademe.fr/changement-climatique/9821-avis-de-l-ademe-la-neutralite-carbone.html",
     "bf_categorie": "Transitions",
-    "bf_description": "&lt;p&gt;La Méditerranée est confrontée à des défis climatiques et environnementaux majeurs : réchauffement accéléré, raréfaction des ressources en eau, pollution plastique, dépendance aux énergies fossiles et aux importations.&lt;/p&gt; &lt;p&gt;Dans ce contexte, cette étude explore des alternative",
+    "bf_description": "&lt;p&gt;Pour arrêter le processus de réchauffement, le solde net des émissions anthropiques de gaz à effet de serre, qui correspond à la différence entre les émissions et les quantités absorbées de l’atmosphère, doit être égal à zéro. &lt;strong&gt;On parle alors de neutralité carbone.&lt;/strong&g",
     "bf_tags": "ADEME - Librairie",
     "bf_type": "Actualite",
     "bf_formulaire": "actu"
   },
   {
-    "bf_titre": "PRATIQUES DE REPORTING CSRD SUR L&#039;ECONOMIE CIRCULAIRE - RAPPORT D&#039;ANALYSE ET GRILLE D&#039;AUTO EVALUATION",
-    "bf_lien": "https://librairie.ademe.fr/economie-circulaire-et-dechets/9812-pratiques-de-reporting-csrd-sur-l-economie-circulaire-rapport-d-analyse-et-grille-d-auto-evaluation.html",
+    "bf_titre": "Coopération inter-MIN autour de la lutte contre le gaspillage alimentaire",
+    "bf_lien": "https://librairie.ademe.fr/economie-circulaire-et-dechets/9819-cooperation-inter-min-autour-de-la-lutte-contre-le-gaspillage-alimentaire.html",
     "bf_categorie": "Transitions",
-    "bf_description": "&lt;p&gt;&lt;span style=&quot;font-size:inherit;&quot;&gt;En collaboration avec les cabinets Circul&#039;R et iCare, l&#039;ADEME a mené une étude sur le reporting ESRS E5. L&#039;objectif : dresser un panorama des pratiques de près de 50 entreprises européennes, éclairé par les retours d&#039;expér",
+    "bf_description": "&lt;p style=&quot;margin-left:38px;&quot;&gt;&lt;span style=&quot;font-size:9pt;&quot;&gt;&lt;span style=&quot;color:#1d1d1b;&quot;&gt;Les Marchés d’Intérêt National (MIN) occupent une place stratégique dans la chaîne alimentaire en réunissant sur un même site, producteurs, grossistes, logisticiens,",
     "bf_tags": "ADEME - Librairie",
     "bf_type": "Actualite",
     "bf_formulaire": "actu"
   },
   {
-    "bf_titre": "The energy strategies of US BIG TECH companies",
-    "bf_lien": "https://librairie.ademe.fr/societe-et-politiques-publiques/9811-the-energy-strategies-of-us-big-tech-companies.html",
+    "bf_titre": "Lettre ADEME Recherche n° 56 - décembre 2026",
+    "bf_lien": "https://librairie.ademe.fr/changement-climatique/9818-lettre-ademe-recherche-n-56-decembre-2026-9791029727931.html",
     "bf_categorie": "Transitions",
-    "bf_description": "&lt;p style=&quot;margin-left:38px;&quot;&gt;&lt;span style=&quot;font-size:9pt;&quot;&gt;&lt;span style=&quot;color:#1d1d1b;&quot;&gt;The AI revolution is profoundly reshaping the relationship between the digital and energy sectors. Long regarded as mere electricity consumers, major US technology c",
+    "bf_description": "&lt;p&gt;Face à l’intensification des vagues de chaleur estivales et à leurs impacts socio-sanitaires, les collectivités territoriales se trouvent en première ligne. Le rafraîchissement urbain n’est plus seulement une option esthétique ou de confort saisonnier : c’est un impératif absolu de santé pu",
     "bf_tags": "ADEME - Librairie",
     "bf_type": "Actualite",
     "bf_formulaire": "actu"
@@ -1422,46 +1422,46 @@
     "bf_formulaire": "actu"
   },
   {
-    "bf_titre": "Commerce de centre-ville : la fin d'un modèle pousse les élus à revoir leur stratégie",
-    "bf_lien": "https://www.banquedesterritoires.fr/commerce-de-centre-ville-la-fin-dun-modele-pousse-les-elus-revoir-leur-strategie?pk_campaign=Flux%20RSS&pk_kwd=2026-12-06&pk_source=Actualit%C3%A9s%20Localtis&pk_medium=RSS",
+    "bf_titre": "Le plan d'accélération de l'adaptation au changement climatique enfin rendu public",
+    "bf_lien": "https://www.banquedesterritoires.fr/le-plan-dacceleration-de-ladaptation-au-changement-climatique-enfin-rendu-public?pk_campaign=Flux%20RSS&pk_kwd=2026-12-07&pk_source=Actualit%C3%A9s%20Localtis&pk_medium=RSS",
     "bf_categorie": "Finances",
-    "bf_description": "Le modèle commercial qui a structuré les centres-villes pendant plusieurs décennies fait face à un \"changement profond\". Pour conforter le commerce de proximité, élus et experts préconisent une stratégie territoriale globale mobilisant urbanisme, foncier, logement, services et animation économique a",
+    "bf_description": "Monique Barbut a présenté, ce 7 décembre, son plan d'accélération de l'adaptation au changement climatique que lui avait commandé le Premier ministre au sortir de l'été. Un plan qui prévoit de puiser fortement dans le fonds vert pour atteindre les objectifs devant être atteints d'ici à l'été prochai",
     "bf_tags": "Banque des Territoires",
     "bf_type": "Actualite",
     "bf_formulaire": "actu"
   },
   {
-    "bf_titre": "Gestion des fonds européens par les régions : le gouvernement soutient une initiative de Renaud Muselier",
-    "bf_lien": "https://www.banquedesterritoires.fr/gestion-des-fonds-europeens-le-gouvernement-soutient-une-initiative-de-renaud-muselier?pk_campaign=Flux%20RSS&pk_kwd=2026-12-06&pk_source=Actualit%C3%A9s%20Localtis&pk_medium=RSS",
+    "bf_titre": "Bilan triennal SRU (2023-2025) : plus de deux tiers des communes sous les objectifs de logements sociaux",
+    "bf_lien": "https://www.banquedesterritoires.fr/bilan-triennal-sru-2023-2025-plus-de-deux-tiers-des-communes-sous-les-objectifs-de-logements?pk_campaign=Flux%20RSS&pk_kwd=2026-12-07&pk_source=Actualit%C3%A9s%20Localtis&pk_medium=RSS",
     "bf_categorie": "Finances",
-    "bf_description": "Sous la pression des régions, le gouvernement confirme le maintien de leur rôle d'autorités de gestion des fonds européens après 2027. En clôture du congrès de Régions de France à Dijon, la ministre Françoise Gatel a appuyé une proposition de loi de Renaud Muselier. Elle a par ailleurs ouvert la voi",
+    "bf_description": "Selon le dernier palmarès triennal de la Fondation pour le logement des défavorisés, publié début décembre, près de sept communes soumises à la loi SRU sur dix n'ont pas atteint leurs objectifs de rattrapage en logements sociaux sur la période 2023-2025. Entre insuffisance de production et sous-repr",
     "bf_tags": "Banque des Territoires",
     "bf_type": "Actualite",
     "bf_formulaire": "actu"
   },
   {
-    "bf_titre": "Logement, mobilité, équipements : les enjeux cachés de la réindustrialisation",
-    "bf_lien": "https://www.banquedesterritoires.fr/logement-mobilite-equipements-les-enjeux-caches-de-la-reindustrialisation?pk_campaign=Flux%20RSS&pk_kwd=2026-12-06&pk_source=Actualit%C3%A9s%20Localtis&pk_medium=RSS",
+    "bf_titre": "Accessibilité universelle : une \"stratégie nationale et territoriale\" 2026-2029 pour améliorer le pilotage",
+    "bf_lien": "https://www.banquedesterritoires.fr/accessibilite-universelle-une-strategie-nationale-et-territoriale-2026-2029-pour-ameliorer-le?pk_campaign=Flux%20RSS&pk_kwd=2026-12-07&pk_source=Actualit%C3%A9s%20Localtis&pk_medium=RSS",
     "bf_categorie": "Finances",
-    "bf_description": "Avec l'arrivée en trombe de grands projets industriels sur leur territoire, les collectivités doivent répondre dans l'urgence à des besoins en logements, transports et équipements publics. Mais elles se heurtent à des capacités financières limitées, à des difficultés de coordination et à de fortes i",
+    "bf_description": "Pour atteindre les objectifs d'accessibilité aux personnes handicapées fixés depuis plus de 20 ans, une stratégie sera portée au niveau national par la délégation interministérielle à l'accessibilité, au niveau territorial par les préfets. Les associations d'élus et collectivités volontaires seront ",
     "bf_tags": "Banque des Territoires",
     "bf_type": "Actualite",
     "bf_formulaire": "actu"
   },
   {
-    "bf_titre": "Événements des 17 et 18 octobre : des maires ignorés, des forces de sécurité sous-dimensionnées, sous-équipées et inorganisées",
-    "bf_lien": "https://www.banquedesterritoires.fr/evenements-des-17-et-18-octobre-des-maires-ignores-des-forces-de-securite-sous-dimensionnees-sous?pk_campaign=Flux%20RSS&pk_kwd=2026-12-06&pk_source=Actualit%C3%A9s%20Localtis&pk_medium=RSS",
+    "bf_titre": "Déclarations de patrimoine : le Sénat adopte une mesure de mansuétude à l'égard des maires hors délai",
+    "bf_lien": "https://www.banquedesterritoires.fr/declarations-de-patrimoine-le-senat-adopte-une-mesure-de-mansuetude-legard-des-maires-hors-delai?pk_campaign=Flux%20RSS&pk_kwd=2026-12-07&pk_source=Actualit%C3%A9s%20Localtis&pk_medium=RSS",
     "bf_categorie": "Finances",
-    "bf_description": "Au Sénat comme à l'Assemblée nationale, les missions d'enquête sur les événements des 17 et 18 octobre poursuivent leurs travaux. Tous deux auditionnés par la chambre basse, les maires de Limoges et de Marseille dépeignent des situations très similaires : une absence d'informations en amont et penda",
+    "bf_description": "A l'occasion de la discussion le 6 décembre du projet de loi de finances (PLF) pour 2027, le Sénat a voté l'instauration d'un \"droit à l'erreur\" en faveur des maires élus en mars dernier, qui ont déposé leur déclaration de situation patrimoniale hors délai. Cette mesure exceptionnelle donne de l'esp",
     "bf_tags": "Banque des Territoires",
     "bf_type": "Actualite",
     "bf_formulaire": "actu"
   },
   {
-    "bf_titre": "Retrait-gonflement des sols argileux : la proposition de loi refondant le régime d’indemnisation passe le cap de l’Assemblée nationale en seconde lecture",
-    "bf_lien": "https://www.banquedesterritoires.fr/retrait-gonflement-des-sols-argileux-la-proposition-de-loi-refondant-le-regime-dindemnisation-passe?pk_campaign=Flux%20RSS&pk_kwd=2026-12-06&pk_source=Actualit%C3%A9s%20Localtis&pk_medium=RSS",
+    "bf_titre": "Eau : le contenu des Sdage refondu par arrêté",
+    "bf_lien": "https://www.banquedesterritoires.fr/eau-le-contenu-des-sdage-refondu-par-arrete?pk_campaign=Flux%20RSS&pk_kwd=2026-12-07&pk_source=Actualit%C3%A9s%20Localtis&pk_medium=RSS",
     "bf_categorie": "Finances",
-    "bf_description": "Dans le cadre de la niche écologiste, les députés ont adopté en deuxième lecture ce 3 décembre la proposition de loi visant à mieux indemniser les dégâts causés sur les biens immobiliers par le phénomène de retrait-gonflement des argiles (RGA). Le texte doit maintenant revenir devant le Sénat, qui l",
+    "bf_description": "L’arrêté cadrant le contenu des schémas directeurs d’aménagement et de gestion des eaux (Sdage) du prochain cycle 2028-2033 est paru. Il s’agit notamment d’y intégrer l’analyse des impacts socio-économiques sur l’agriculture en application de la loi d’urgence agricole promulguée cet été. La mobilisa",
     "bf_tags": "Banque des Territoires",
     "bf_type": "Actualite",
     "bf_formulaire": "actu"
