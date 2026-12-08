@@ -1287,6 +1287,33 @@
     "bf_formulaire": "6"
   },
   {
+    "bf_titre": "Ruptures des continuités écologiques : le Cerema présente ses travaux au colloque 2026 de l'Infrastructures and Ecology Network Europe",
+    "bf_lien": "https://www.cerema.fr/fr/actualites/ruptures-continuites-ecologiques-cerema-presente-ses-travaux",
+    "bf_categorie": "Transitions",
+    "bf_description": "Publié le Mardi 8 décembre 2026 Aménager avec la biodiversité passage à faune en expérimentation L’IENE (Infrastructure and Ecology Network Europe) est un réseau international qui cherche à intégrer la biodiversité, la connectivité écologique et la résilience climatique dans la planification, la con",
+    "bf_tags": "CEREMA",
+    "bf_type": "Actualite",
+    "bf_formulaire": "actu"
+  },
+  {
+    "bf_titre": "Club des aménagements cyclables d'Occitanie : retour sur la journée du 3 novembre 2026",
+    "bf_lien": "https://www.cerema.fr/fr/actualites/club-amenagements-cyclables-occitanie-retour-journee-du-3",
+    "bf_categorie": "Transitions",
+    "bf_description": "Publié le Mardi 8 décembre 2026 Vélo, marche, accessibilité Modes actifs à Toulouse Le cinquième CLACYCO a été accueilli dans les locaux de Toulouse (…) Lire la suite",
+    "bf_tags": "CEREMA",
+    "bf_type": "Actualite",
+    "bf_formulaire": "actu"
+  },
+  {
+    "bf_titre": "Les conférences du Club Aménagements Cyclables d'Occitanie",
+    "bf_lien": "https://www.cerema.fr/fr/actualites/conferences-du-club-amenagements-cyclables-occitanie",
+    "bf_categorie": "Transitions",
+    "bf_description": "Publié le Lundi 7 décembre 2026 Vélo, marche, accessibilité touristes à vélo en Occitanie Initié en 2024, le Club Aménagements Cyclables d&#039;Occitanie est un lieu d&#039;échanges entre acteurs de la mobilité cyclable. Il leur offre un espace pour aborder les actualités régionales, s&#039;interrog",
+    "bf_tags": "CEREMA",
+    "bf_type": "Actualite",
+    "bf_formulaire": "actu"
+  },
+  {
     "bf_titre": "Piscines publiques : économiser l’eau et l’énergie. Guide pratique pour réduire les consommations et maîtriser les coûts",
     "bf_lien": "https://www.cerema.fr/fr/actualites/piscines-publiques-economiser-eau-energie-guide-pratique",
     "bf_categorie": "Transitions",
@@ -1305,73 +1332,46 @@
     "bf_formulaire": "actu"
   },
   {
-    "bf_titre": "Rendre la mobilité plus sûre : le Cerema élabore le contenu d’une formation en ligne sur la sécurité routière",
-    "bf_lien": "https://www.cerema.fr/fr/actualites/rendre-mobilite-plus-sure-cerema-elabore-contenu-formation",
+    "bf_titre": "Identifying and reporting external dependencies in climate transition plans : a practical guide",
+    "bf_lien": "https://librairie.ademe.fr/societe-et-politiques-publiques/9829-identifying-and-reporting-external-dependencies-in-climate-transition-plans-a-practical-guide.html",
     "bf_categorie": "Transitions",
-    "bf_description": "Publié le Vendredi 4 décembre 2026 Sécurité routière Illustration formation Au cours des six derniers mois, le Cerema a élaboré le contenu d’une formation en ligne pour l’EIT Urban Mobility (Institut européen d’innovation et de technologie – Mobilité urbaine). Cette formation, intitulée &quot;Rendre",
-    "bf_tags": "CEREMA",
-    "bf_type": "Actualite",
-    "bf_formulaire": "actu"
-  },
-  {
-    "bf_titre": "Mesurer la qualité de l’air dans les territoires avec des micro-capteurs",
-    "bf_lien": "https://www.cerema.fr/fr/actualites/mesurer-qualite-air-territoires-micro-capteurs",
-    "bf_categorie": "Transitions",
-    "bf_description": "Publié le Vendredi 4 décembre 2026 Qualité de l&#039;air et nuisances sonores capteurs de qualité de l&#039;air extérieur Au quotidien, les élus locaux sont de plus en plus sollicités par la population sur la qualité de l’air. Selon le baromètre d’opinion 2025 (ADEME, OpinionWay), 61 % des Français ",
-    "bf_tags": "CEREMA",
-    "bf_type": "Actualite",
-    "bf_formulaire": "actu"
-  },
-  {
-    "bf_titre": "Comparaison de solutions de prévention et de gestion des déchets de la construction et de l’aménagement : le Cerema explore des indicateurs environnementaux et économiques",
-    "bf_lien": "https://www.cerema.fr/fr/actualites/comparaison-solutions-prevention-gestion-dechets",
-    "bf_categorie": "Transitions",
-    "bf_description": "Publié le Jeudi 3 décembre 2026 Economie circulaire du BTP Benne de déchets de chantier Le secteur de la construction et de l’aménagement est le premier producteur de déchets en France (70 % des déchets) et premier consommateur de ressources. Depuis une décennie, des politiques de prévention et de g",
-    "bf_tags": "CEREMA",
-    "bf_type": "Actualite",
-    "bf_formulaire": "actu"
-  },
-  {
-    "bf_titre": "Suivi technique, économique et environnemental de 5 installations de méthanisation 2024",
-    "bf_lien": "https://librairie.ademe.fr/economie-circulaire-et-dechets/9823-suivi-technique-economique-et-environnemental-de-5-installations-de-methanisation-2024.html",
-    "bf_categorie": "Transitions",
-    "bf_description": "&lt;p&gt;&lt;span style=&quot;font-size:12px;&quot;&gt;&lt;span style=&quot;background-color:#FFFFFF;&quot;&gt;&lt;span style=&quot;color:#000000;&quot;&gt;Pour mieux partager les retours d&#039;expérience de la filière méthanisation, l&#039;ADEME a organisé la mise en place de suivis de performance",
+    "bf_description": "&lt;p&gt;The implementation of a company&#039;s transition plan depends on many external factors : public policy environment, available technologies, existing infrastructures, access to resources or market developments. Identifying these dependencies is key to reinforce a transition plan&#039;s cred",
     "bf_tags": "ADEME - Librairie",
     "bf_type": "Actualite",
     "bf_formulaire": "actu"
   },
   {
-    "bf_titre": "Le Programme Territoire Engagé Transition Écologique",
-    "bf_lien": "https://librairie.ademe.fr/air/9822-le-programme-territoire-engage-transition-ecologique.html",
+    "bf_titre": "Lettre d&#039;information ADEME Bourgogne-Franche-Comté n°41",
+    "bf_lien": "https://librairie.ademe.fr/societe-et-politiques-publiques/9828-lettre-d-information-ademe-bourgogne-franche-comte-n41.html",
     "bf_categorie": "Transitions",
-    "bf_description": "&lt;p&gt;Élus, vous souhaitez mieux comprendre le programme Territoire Engagé Transition Écologique (T.E.T.E.) !&lt;br /&gt; Cette brochure vous présente l’essentiel du programme : son offre, ses bénéfices pour votre collectivité et quelques chiffres clés. &lt;br /&gt; Le programme propose une offre",
+    "bf_description": "&lt;p&gt;&lt;strong&gt;Au sommaire :&lt;/strong&gt;&lt;/p&gt; &lt;ul&gt; &lt;li&gt;&lt;strong&gt;A la une :&lt;/strong&gt; Électrifier et s’adapter au climat&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Zoom&lt;/strong&gt; : Les nouveautés de Décarb flash&lt;/li&gt; &lt;li&gt;L’ADEME, acteur du plan Électrifi",
     "bf_tags": "ADEME - Librairie",
     "bf_type": "Actualite",
     "bf_formulaire": "actu"
   },
   {
-    "bf_titre": "AVIS de l&#039;ADEME : La neutralité carbone",
-    "bf_lien": "https://librairie.ademe.fr/changement-climatique/9821-avis-de-l-ademe-la-neutralite-carbone.html",
+    "bf_titre": "Collectifs numériques résilients et solidaires",
+    "bf_lien": "https://librairie.ademe.fr/economie-circulaire-et-dechets/9826-collectifs-numeriques-resilients-et-solidaires.html",
     "bf_categorie": "Transitions",
-    "bf_description": "&lt;p&gt;Pour arrêter le processus de réchauffement, le solde net des émissions anthropiques de gaz à effet de serre, qui correspond à la différence entre les émissions et les quantités absorbées de l’atmosphère, doit être égal à zéro. &lt;strong&gt;On parle alors de neutralité carbone.&lt;/strong&g",
+    "bf_description": "&lt;p&gt;&lt;span style=&quot;font-size:10pt;&quot;&gt;&lt;span style=&quot;background-color:#FFFFFF;&quot;&gt;&lt;span style=&quot;color:#212529;&quot;&gt;Le développement du collectif pour des territoires numériques résilients et solidaires répond à un besoin croissant d’unir, de structurer et d’o",
     "bf_tags": "ADEME - Librairie",
     "bf_type": "Actualite",
     "bf_formulaire": "actu"
   },
   {
-    "bf_titre": "Coopération inter-MIN autour de la lutte contre le gaspillage alimentaire",
-    "bf_lien": "https://librairie.ademe.fr/economie-circulaire-et-dechets/9819-cooperation-inter-min-autour-de-la-lutte-contre-le-gaspillage-alimentaire.html",
+    "bf_titre": "Projet INNOFIB - Procédé innovant de fonctionnalisation par voie sèche de la fibre de chanvre.",
+    "bf_lien": "https://librairie.ademe.fr/batiment/9825-projet-innofib-procede-innovant-de-fonctionnalisation-par-voie-seche-de-la-fibre-de-chanvre.html",
     "bf_categorie": "Transitions",
-    "bf_description": "&lt;p style=&quot;margin-left:38px;&quot;&gt;&lt;span style=&quot;font-size:9pt;&quot;&gt;&lt;span style=&quot;color:#1d1d1b;&quot;&gt;Les Marchés d’Intérêt National (MIN) occupent une place stratégique dans la chaîne alimentaire en réunissant sur un même site, producteurs, grossistes, logisticiens,",
+    "bf_description": "&lt;p&gt;Le projet INNOFIB vise à développer un procédé de fonctionnalisation innovant permettant d’améliorer la morphologie des fibres de chanvre, d’homogénéiser leur qualité et d’apporter un traitement améliorant la durabilité et la réaction au feu des produits. Deux nouveaux produits biosourcés p",
     "bf_tags": "ADEME - Librairie",
     "bf_type": "Actualite",
     "bf_formulaire": "actu"
   },
   {
-    "bf_titre": "Lettre ADEME Recherche n° 56 - décembre 2026",
-    "bf_lien": "https://librairie.ademe.fr/changement-climatique/9818-lettre-ademe-recherche-n-56-decembre-2026-9791029727931.html",
+    "bf_titre": "Projet ECOLACTIC : production d&#039;acide lactique biosourcé par voie biologique",
+    "bf_lien": "https://librairie.ademe.fr/industrie-et-production-durable/9824-projet-ecolactic-production-d-acide-lactique-biosource-par-voie-biologique.html",
     "bf_categorie": "Transitions",
-    "bf_description": "&lt;p&gt;Face à l’intensification des vagues de chaleur estivales et à leurs impacts socio-sanitaires, les collectivités territoriales se trouvent en première ligne. Le rafraîchissement urbain n’est plus seulement une option esthétique ou de confort saisonnier : c’est un impératif absolu de santé pu",
+    "bf_description": "&lt;p&gt;L’objectif du projet Ecolactic est d’écoconcevoir un procédé industriel d’une technologie émergente, technologiquement et viable et de moindre impact environnemental que les filières existantes, en vue de sa mise en oeuvre à l’échelle pilote. Il s’inscrit dans un contexte d’économie circula",
     "bf_tags": "ADEME - Librairie",
     "bf_type": "Actualite",
     "bf_formulaire": "actu"
@@ -1422,46 +1422,46 @@
     "bf_formulaire": "actu"
   },
   {
-    "bf_titre": "Le plan d'accélération de l'adaptation au changement climatique enfin rendu public",
-    "bf_lien": "https://www.banquedesterritoires.fr/le-plan-dacceleration-de-ladaptation-au-changement-climatique-enfin-rendu-public?pk_campaign=Flux%20RSS&pk_kwd=2026-12-07&pk_source=Actualit%C3%A9s%20Localtis&pk_medium=RSS",
+    "bf_titre": "Emmanuel Macron donne le feu vert à huit nouveaux EPR2, et fait plancher EDF sur six autres",
+    "bf_lien": "https://www.banquedesterritoires.fr/emmanuel-macron-donne-le-feu-vert-huit-nouveaux-epr2-et-fait-plancher-edf-sur-six-autres?pk_campaign=Flux%20RSS&pk_kwd=2026-12-08&pk_source=Actualit%C3%A9s%20Localtis&pk_medium=RSS",
     "bf_categorie": "Finances",
-    "bf_description": "Monique Barbut a présenté, ce 7 décembre, son plan d'accélération de l'adaptation au changement climatique que lui avait commandé le Premier ministre au sortir de l'été. Un plan qui prévoit de puiser fortement dans le fonds vert pour atteindre les objectifs devant être atteints d'ici à l'été prochai",
+    "bf_description": "Lors d'un conseil de politique du nucléaire tenu ce 8 décembre, le président de la République a annoncé la validation, par la Commission européenne, du financement de la construction des six premiers réacteurs nucléaires EPR2 actée dans la programmation pluriannuelle de l'énergie (PPE). Il a par ail",
     "bf_tags": "Banque des Territoires",
     "bf_type": "Actualite",
     "bf_formulaire": "actu"
   },
   {
-    "bf_titre": "Bilan triennal SRU (2023-2025) : plus de deux tiers des communes sous les objectifs de logements sociaux",
-    "bf_lien": "https://www.banquedesterritoires.fr/bilan-triennal-sru-2023-2025-plus-de-deux-tiers-des-communes-sous-les-objectifs-de-logements?pk_campaign=Flux%20RSS&pk_kwd=2026-12-07&pk_source=Actualit%C3%A9s%20Localtis&pk_medium=RSS",
+    "bf_titre": "Régis Juanico : \"Organiser de grands événements sportifs internationaux, c'est la marque de fabrique de la France\"",
+    "bf_lien": "https://www.banquedesterritoires.fr/regis-juanico-organiser-de-grands-evenements-sportifs-internationaux-cest-la-marque-de-fabrique-de?pk_campaign=Flux%20RSS&pk_kwd=2026-12-08&pk_source=Actualit%C3%A9s%20Localtis&pk_medium=RSS",
     "bf_categorie": "Finances",
-    "bf_description": "Selon le dernier palmarès triennal de la Fondation pour le logement des défavorisés, publié début décembre, près de sept communes soumises à la loi SRU sur dix n'ont pas atteint leurs objectifs de rattrapage en logements sociaux sur la période 2023-2025. Entre insuffisance de production et sous-repr",
+    "bf_description": "Régis Juanico, maire de Saint-Étienne, a été élu en juin 2026 à la présidence de Territoires d'événements sportifs. Pour Localtis, cet élu local, qui fut rapporteur spécial du budget des sports à l'Assemblée nationale de 2012 à 2017, revient sur les enjeux liés à l'accueil des grands événements spor",
     "bf_tags": "Banque des Territoires",
     "bf_type": "Actualite",
     "bf_formulaire": "actu"
   },
   {
-    "bf_titre": "Accessibilité universelle : une \"stratégie nationale et territoriale\" 2026-2029 pour améliorer le pilotage",
-    "bf_lien": "https://www.banquedesterritoires.fr/accessibilite-universelle-une-strategie-nationale-et-territoriale-2026-2029-pour-ameliorer-le?pk_campaign=Flux%20RSS&pk_kwd=2026-12-07&pk_source=Actualit%C3%A9s%20Localtis&pk_medium=RSS",
+    "bf_titre": "Transports publics : les cinq priorités de l'UTPF pour la prochaine présidentielle",
+    "bf_lien": "https://www.banquedesterritoires.fr/transports-publics-les-cinq-priorites-de-lutpf-pour-la-prochaine-presidentielle?pk_campaign=Flux%20RSS&pk_kwd=2026-12-08&pk_source=Actualit%C3%A9s%20Localtis&pk_medium=RSS",
     "bf_categorie": "Finances",
-    "bf_description": "Pour atteindre les objectifs d'accessibilité aux personnes handicapées fixés depuis plus de 20 ans, une stratégie sera portée au niveau national par la délégation interministérielle à l'accessibilité, au niveau territorial par les préfets. Les associations d'élus et collectivités volontaires seront ",
+    "bf_description": "Pour que les enjeux de transports publics ne soit pas l'angle mort des programmes des candidats à la prochaine élection présidentielle, l'Union des transports publics et ferroviaires (UTPF) a présenté ce 8 décembre cinq priorités s'appuyant sur une étude prospective à l'horizon 2050. Les professionn",
     "bf_tags": "Banque des Territoires",
     "bf_type": "Actualite",
     "bf_formulaire": "actu"
   },
   {
-    "bf_titre": "Déclarations de patrimoine : le Sénat adopte une mesure de mansuétude à l'égard des maires hors délai",
-    "bf_lien": "https://www.banquedesterritoires.fr/declarations-de-patrimoine-le-senat-adopte-une-mesure-de-mansuetude-legard-des-maires-hors-delai?pk_campaign=Flux%20RSS&pk_kwd=2026-12-07&pk_source=Actualit%C3%A9s%20Localtis&pk_medium=RSS",
+    "bf_titre": "Projet de loi Logement : l'alliance du secteur face au risque d'une \"année blanche\"",
+    "bf_lien": "https://www.banquedesterritoires.fr/projet-de-loi-logement-lalliance-du-secteur-face-au-risque-dune-annee-blanche?pk_campaign=Flux%20RSS&pk_kwd=2026-12-08&pk_source=Actualit%C3%A9s%20Localtis&pk_medium=RSS",
     "bf_categorie": "Finances",
-    "bf_description": "A l'occasion de la discussion le 6 décembre du projet de loi de finances (PLF) pour 2027, le Sénat a voté l'instauration d'un \"droit à l'erreur\" en faveur des maires élus en mars dernier, qui ont déposé leur déclaration de situation patrimoniale hors délai. Cette mesure exceptionnelle donne de l'esp",
+    "bf_description": "Réunies le 7 décembre au ministère du Logement, 21 organisations de la chaîne du logement, des promoteurs aux bailleurs sociaux, demandent d'une même voix au Parlement d'adopter sans délai le projet de loi de relance et de décentralisation. Pour sortir de l'impasse, le gouvernement renonce au droit ",
     "bf_tags": "Banque des Territoires",
     "bf_type": "Actualite",
     "bf_formulaire": "actu"
   },
   {
-    "bf_titre": "Eau : le contenu des Sdage refondu par arrêté",
-    "bf_lien": "https://www.banquedesterritoires.fr/eau-le-contenu-des-sdage-refondu-par-arrete?pk_campaign=Flux%20RSS&pk_kwd=2026-12-07&pk_source=Actualit%C3%A9s%20Localtis&pk_medium=RSS",
+    "bf_titre": "Mouvement lycéen : le gouvernement rend une nouvelle copie",
+    "bf_lien": "https://www.banquedesterritoires.fr/mouvement-lyceen-le-gouvernement-rend-une-nouvelle-copie?pk_campaign=Flux%20RSS&pk_kwd=2026-12-08&pk_source=Actualit%C3%A9s%20Localtis&pk_medium=RSS",
     "bf_categorie": "Finances",
-    "bf_description": "L’arrêté cadrant le contenu des schémas directeurs d’aménagement et de gestion des eaux (Sdage) du prochain cycle 2028-2033 est paru. Il s’agit notamment d’y intégrer l’analyse des impacts socio-économiques sur l’agriculture en application de la loi d’urgence agricole promulguée cet été. La mobilisa",
+    "bf_description": "Le gouvernement a annoncé un second train de mesures pour répondre au mouvement lycéen et étudiant entamé à la rentrée 2026. Il propose notamment des moyens supplémentaires pour augmenter le nombre de places dans l'enseignement supérieur ou le nombre des personnels médicosociaux au lycée. Des annonc",
     "bf_tags": "Banque des Territoires",
     "bf_type": "Actualite",
     "bf_formulaire": "actu"
