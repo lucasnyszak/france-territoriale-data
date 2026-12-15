@@ -1287,6 +1287,24 @@
     "bf_formulaire": "6"
   },
   {
+    "bf_titre": "Capteurs et mesures de la pratique du vélo : Retour sur le Rendez-vous Mobilités du 5 novembre 2026",
+    "bf_lien": "https://www.cerema.fr/fr/actualites/capteurs-mesures-pratique-du-velo-retour-rendez-vous",
+    "bf_categorie": "Transitions",
+    "bf_description": "Publié le Lundi 14 décembre 2026 Vélo, marche, accessibilité Compteur de cyclistes à Paris Technologies de comptage&amp;nbsp;: Panorama des solutions et de leurs performances&amp;nbsp;Quelles technologies pour quels aménagements ?&amp;nbsp; Les recommandations du Cerema et du Réseau Vélo &amp;amp; M",
+    "bf_tags": "CEREMA",
+    "bf_type": "Actualite",
+    "bf_formulaire": "actu"
+  },
+  {
+    "bf_titre": "Premier bilan de l’avancée du dispositif Eco-Energie Tertiaire en Normandie :  la DREAL Normandie et le Cerema vous présentent leur analyse",
+    "bf_lien": "https://www.cerema.fr/fr/actualites/premier-bilan-avancee-du-dispositif-eco-energie-tertiaire",
+    "bf_categorie": "Transitions",
+    "bf_description": "Publié le Lundi 14 décembre 2026 Performances environnementales et énergétiques Chantier d&#039;isolation d&#039;un bâtiment Décret tertiaire : une analyse des bâtiments assujettis au niveau régionalEn vigueur depuis octobre 2019, le dispositif &quot;Éco Énergie Tertiaire&quot; (EET), plus communéme",
+    "bf_tags": "CEREMA",
+    "bf_type": "Actualite",
+    "bf_formulaire": "actu"
+  },
+  {
     "bf_titre": "Qualité de l’air intérieur : quand l’air extérieur entre dans nos bâtiments, comprendre les liens pour mieux agir - Retour sur le webinaire du 13 novembre 2026",
     "bf_lien": "https://www.cerema.fr/fr/actualites/qualite-air-interieur-quand-air-exterieur-entre-nos",
     "bf_categorie": "Transitions",
@@ -1314,20 +1332,38 @@
     "bf_formulaire": "actu"
   },
   {
-    "bf_titre": "Vivre en montagne avec la nouvelle donne climatique",
-    "bf_lien": "https://www.cerema.fr/fr/actualites/vivre-montagne-nouvelle-donne-climatique",
+    "bf_titre": "DIALOGUE FRANCO-DOMINICAIN 2025-2026 : Un regard croisé sur les enjeux de la transition énergétique",
+    "bf_lien": "https://librairie.ademe.fr/energies/9846-dialogue-franco-dominicain-2025-2026-un-regard-croise-sur-les-enjeux-de-la-transition-energetique.html",
     "bf_categorie": "Transitions",
-    "bf_description": "Publié le Vendredi 11 décembre 2026 Risques inondations et mouvements de terrain, Stratégies, résilience et projets de transition couverture Alors que les territoires de montagne font face à des changements rapides liés aux risques naturels et climatiques, l&#039;enjeu est d&#039;anticiper afin de p",
-    "bf_tags": "CEREMA",
+    "bf_description": "&lt;p&gt;Un partenariat entre l’AFD, l’ADEME et le ministère de l’Énergie et des Mines de la République dominicaine (MEM) afin de favoriser le partage d’expertises sur la transition énergétique en milieu insulaire. Financé par le Fonds d’expertise technique et d’échanges d’expériences (FEXTE), le pr",
+    "bf_tags": "ADEME - Librairie",
     "bf_type": "Actualite",
     "bf_formulaire": "actu"
   },
   {
-    "bf_titre": "Démarrer et structurer un observatoire des friches en 6 étapes : un guide pour les collectivités et acteurs publics",
-    "bf_lien": "https://www.cerema.fr/fr/actualites/demarrer-structurer-observatoire-friches-6-etapes-guide",
+    "bf_titre": "ALIMentation des bases de données – Agriculture Urbaine et Pollution",
+    "bf_lien": "https://librairie.ademe.fr/urbanisme-territoires-et-sols/9845-alimentation-des-bases-de-donnees-agriculture-urbaine-et-pollution.html",
     "bf_categorie": "Transitions",
-    "bf_description": "Publié le Jeudi 10 décembre 2026 Lutte contre l&#039;artificialisation des sols et sobriété foncière friche en Normandie La France compte jusqu’à 155&amp;nbsp;000 hectares de sites en friches, qui représentent un potentiel foncier important&amp;nbsp;: un des principaux besoins est d’identifier les f",
-    "bf_tags": "CEREMA",
+    "bf_description": "&lt;p&gt;ALIMAUP (ALIMentation des bases de données – Agriculture Urbaine et Pollution) est un projet de recherche mené en 2024/2025 par SecurAgri (AgroParisTech Innovation) visant à mettre en forme et valoriser des données de contamination des sols et des végétaux dans les bases de données national",
+    "bf_tags": "ADEME - Librairie",
+    "bf_type": "Actualite",
+    "bf_formulaire": "actu"
+  },
+  {
+    "bf_titre": "Fermob : l&#039;écoconception s&#039;invite à l&#039;intérieur",
+    "bf_lien": "https://librairie.ademe.fr/economie-circulaire-et-dechets/9839-fermob-l-ecoconception-s-invite-a-l-interieur.html",
+    "bf_categorie": "Transitions",
+    "bf_description": "&lt;p&gt;&lt;span style=&quot;font-size:12pt;&quot;&gt;Réputée pour son mobilier d&#039;extérieur, l&#039;entreprise Fermob, implantée dans l&#039;Ain, a choisi d&#039;intégrer l&#039;écoconception dès le développement de sa première gamme indoor. Avec le soutien de l&#039;ADEME et l&#039;accompagne",
+    "bf_tags": "ADEME - Librairie",
+    "bf_type": "Actualite",
+    "bf_formulaire": "actu"
+  },
+  {
+    "bf_titre": "L&#039;autoconsommation  individuelle et collective dans l&#039;habitat aux Antilles",
+    "bf_lien": "https://librairie.ademe.fr/energies/9784-l-autoconsommation-individuelle-et-collective-dans-l-habitat-aux-antilles-9791029727924.html",
+    "bf_categorie": "Transitions",
+    "bf_description": "&lt;p&gt;Ce document est un guide pratique de l’ADEME consacré à l’autoconsommation photovoltaïque individuelle et collective dans les logements aux Antilles.&lt;/p&gt; &lt;p&gt;Il a pour objectif de sensibiliser et d&#039;accompagner les particuliers et les acteurs de l&#039;habitat dans le dévelop",
+    "bf_tags": "ADEME - Librairie",
     "bf_type": "Actualite",
     "bf_formulaire": "actu"
   },
@@ -1336,42 +1372,6 @@
     "bf_lien": "https://librairie.ademe.fr/energies/9844-chaufferie-bois-dans-un-etablissement-scolaire.html",
     "bf_categorie": "Transitions",
     "bf_description": "&lt;p&gt;L’OGEC (Organisme de Gestion de l’Enseignement Catholique) de Riaillé est une association Loi 1901 à but non lucratif qui gère deux établissements privés sous contrat d’association : l’école Notre-Dame et le collège Saint-Augustin de Riaillé (44). Le projet porte sur le remplacement de la c",
-    "bf_tags": "ADEME - Librairie",
-    "bf_type": "Actualite",
-    "bf_formulaire": "actu"
-  },
-  {
-    "bf_titre": "Evolution du nombre de particules en zone urbaine",
-    "bf_lien": "https://librairie.ademe.fr/air/9843-evolution-du-nombre-de-particules-en-zone-urbaine.html",
-    "bf_categorie": "Transitions",
-    "bf_description": "&lt;p&gt;&lt;span style=&quot;font-size:9pt;&quot;&gt;&lt;span style=&quot;color:#000000;&quot;&gt;Les particules ultrafines sont des particules en suspension dans l’air ayant une masse négligeable. &lt;/span&gt;&lt;span style=&quot;color:#2a2a2a;&quot;&gt;Elles suscitent un &lt;/span&gt;vif intérêt",
-    "bf_tags": "ADEME - Librairie",
-    "bf_type": "Actualite",
-    "bf_formulaire": "actu"
-  },
-  {
-    "bf_titre": "Impact des particules fines sur la COVID-19",
-    "bf_lien": "https://librairie.ademe.fr/air/9842-impact-des-particules-fines-sur-la-covid-19.html",
-    "bf_categorie": "Transitions",
-    "bf_description": "&lt;p&gt;&lt;span style=&quot;font-size:9pt;&quot;&gt;&lt;span style=&quot;font-size:10pt;&quot;&gt;Le projet AIR-COV a analysé les interactions entre pollution de l’air, politiques de confinement et résultats sanitaires liés à la COVID-19 en France. &lt;/span&gt;&lt;/span&gt;&lt;/p&gt; &lt;p&gt;&lt",
-    "bf_tags": "ADEME - Librairie",
-    "bf_type": "Actualite",
-    "bf_formulaire": "actu"
-  },
-  {
-    "bf_titre": "TRANSfert sol-plante des polluants et estimation de l&#039;exposition des Populations en Agriculture Urbaine",
-    "bf_lien": "https://librairie.ademe.fr/urbanisme-territoires-et-sols/9838-transfert-sol-plante-des-polluants-et-estimation-de-l-exposition-des-populations-en-agriculture-urbaine.html",
-    "bf_categorie": "Transitions",
-    "bf_description": "&lt;p&gt;Le projet TRANSPAU s’inscrit dans le développement de l’agriculture urbaine sur des sols potentiellement contaminés, soulevant des enjeux sanitaires liés au transfert des polluants vers les plantes et à l’exposition des populations.&lt;br /&gt; Il vise à améliorer l’évaluation des risques e",
-    "bf_tags": "ADEME - Librairie",
-    "bf_type": "Actualite",
-    "bf_formulaire": "actu"
-  },
-  {
-    "bf_titre": "La Chaleur fatale : Edition 2026",
-    "bf_lien": "https://librairie.ademe.fr/energies/9837-la-chaleur-fatale-edition-2026-9791029727467.html",
-    "bf_categorie": "Transitions",
-    "bf_description": "&lt;p&gt;Eaux de refroidissement, condensats, fumées, air chaud, buées ou vapeur de procédé… sont autant de sources de chaleur jusque-là perdues, dites aussi « fatales ».&lt;/p&gt; &lt;p&gt;Cette &lt;strong&gt;chaleur &lt;/strong&gt;est dans la plupart des cas &lt;strong&gt;récupérable&lt;/strong&gt",
     "bf_tags": "ADEME - Librairie",
     "bf_type": "Actualite",
     "bf_formulaire": "actu"
@@ -1422,46 +1422,46 @@
     "bf_formulaire": "actu"
   },
   {
-    "bf_titre": "Prévention des incendies : l'appel aux maires",
-    "bf_lien": "https://www.banquedesterritoires.fr/prevention-des-incendies-lappel-aux-maires?pk_campaign=Flux%20RSS&pk_kwd=2026-12-13&pk_source=Actualit%C3%A9s%20Localtis&pk_medium=RSS",
+    "bf_titre": "Budget 2027 : dans la dernière ligne droite, le gouvernement fixe un effort élevé pour les collectivités",
+    "bf_lien": "https://www.banquedesterritoires.fr/budget-2027-dans-la-derniere-ligne-droite-le-gouvernement-fixe-un-effort-eleve-pour-les?pk_campaign=Flux%20RSS&pk_kwd=2026-12-15&pk_source=Actualit%C3%A9s%20Localtis&pk_medium=RSS",
     "bf_categorie": "Finances",
-    "bf_description": "Désireux de tirer le bilan des incendies de l'été, le Sénat a organisé une table-ronde qui a notamment mis en lumière l'importance du maire pour faire respecter les obligations légales de débroussaillement, à l'efficacité démontrée, et au-delà pour assurer la concertation entre les différents acteur",
+    "bf_description": "Après l'utilisation par le Premier ministre de l'article 49 alinéa 3 de la Constitution à la fois sur les recettes et les dépenses de l'État, la copie du projet de loi de finances pour 2027 élaborée par le gouvernement est connue. Avec ce texte, qui ne devrait pas connaître de modifications majeures",
     "bf_tags": "Banque des Territoires",
     "bf_type": "Actualite",
     "bf_formulaire": "actu"
   },
   {
-    "bf_titre": "Gestion de la ressource en eau : le ministère de la Transition écologique présente \"15 actions prioritaires\"",
-    "bf_lien": "https://www.banquedesterritoires.fr/gestion-de-la-ressource-en-eau-le-ministere-de-la-transition-ecologique-presente-15-actions?pk_campaign=Flux%20RSS&pk_kwd=2026-12-13&pk_source=Actualit%C3%A9s%20Localtis&pk_medium=RSS",
+    "bf_titre": "Adaptation au changement climatique : la loi de refonte des mécanismes d’assurance est parue",
+    "bf_lien": "https://www.banquedesterritoires.fr/adaptation-au-changement-climatique-la-loi-de-refonte-des-mecanismes-dassurance-est-parue?pk_campaign=Flux%20RSS&pk_kwd=2026-12-15&pk_source=Actualit%C3%A9s%20Localtis&pk_medium=RSS",
     "bf_categorie": "Finances",
-    "bf_description": "À l’issue des conférences territoriales \"L’eau dans nos territoires », organisées en 2025 et 2026, le ministère de la Transition écologique a présenté ce 10 décembre \"15 actions prioritaires pour actualiser et accélérer la mise en œuvre du plan Eau\" de 2023. Ces grandes orientations visent à mieux p",
+    "bf_description": "La loi \"visant à reconnaître une politique nationale d’adaptation au changement climatique et à adapter les mécanismes d’assurance\" introduit l’obligation de reconstruction résiliente après une catastrophe naturelle, en prévoyant notamment une indemnisation pouvant dépasser la valeur du bien concern",
     "bf_tags": "Banque des Territoires",
     "bf_type": "Actualite",
     "bf_formulaire": "actu"
   },
   {
-    "bf_titre": "Violences d'octobre :  premiers chiffres consolidés d'un déferlement mal anticipé",
-    "bf_lien": "https://www.banquedesterritoires.fr/violences-doctobre-premiers-chiffres-consolides-dun-deferlement-mal-anticipe?pk_campaign=Flux%20RSS&pk_kwd=2026-12-13&pk_source=Actualit%C3%A9s%20Localtis&pk_medium=RSS",
+    "bf_titre": "Petite enfance : toujours moins de places dans les crèches publiques et une dynamique de création ralentie dans le privé",
+    "bf_lien": "https://www.banquedesterritoires.fr/petite-enfance-toujours-moins-de-places-dans-les-creches-publiques-et-une-dynamique-de-creation?pk_campaign=Flux%20RSS&pk_kwd=2026-12-15&pk_source=Actualit%C3%A9s%20Localtis&pk_medium=RSS",
     "bf_categorie": "Finances",
-    "bf_description": "Quelque 1.310 cambriolages de commerces, près de 3.000 dégradations et 670 faits de violences contre des personnes dépositaires de l'autorité publique recensés pour la seule journée du 17 octobre : une étude du SSMSI (ministère de l’Intérieur) apporte les premiers éléments consolidés sur les violenc",
+    "bf_description": "Les collectivités territoriales demeurent les premiers gestionnaires de crèches mais ont perdu 62 équipements entre 2024 et 2025. Le secteur privé continue d'accroître son poids dans le secteur avec des créations de micro-crèches, même si un ralentissement certain est perçu à partir de 2025. Dans un",
     "bf_tags": "Banque des Territoires",
     "bf_type": "Actualite",
     "bf_formulaire": "actu"
   },
   {
-    "bf_titre": "Projet de loi Logement : l'Assemblée nationale reprend la main en s'appuyant sur les compromis de la CMP",
-    "bf_lien": "https://www.banquedesterritoires.fr/projet-de-loi-logement-lassemblee-nationale-reprend-la-main-en-sappuyant-sur-les-compromis-de-la?pk_campaign=Flux%20RSS&pk_kwd=2026-12-13&pk_source=Actualit%C3%A9s%20Localtis&pk_medium=RSS",
+    "bf_titre": "Aménageurs, investisseurs, promoteurs : les frontières des métiers s'effacent pour relancer le logement",
+    "bf_lien": "https://www.banquedesterritoires.fr/amenageurs-investisseurs-promoteurs-les-frontieres-des-metiers-seffacent-pour-relancer-le-logement?pk_campaign=Flux%20RSS&pk_kwd=2026-12-15&pk_source=Actualit%C3%A9s%20Localtis&pk_medium=RSS",
     "bf_categorie": "Finances",
-    "bf_description": "Après l’échec de la commission mixte paritaire, l’Assemblée nationale reprend la main sur le projet de loi Logement en intégrant plusieurs compromis. Suppression du droit de veto des maires, maintien des exigences de rénovation énergétique et assouplissement du dispositif Jeanbrun : en commission, l",
+    "bf_description": "Face à la crise du logement, à la raréfaction du foncier et à la complexification des opérations, investisseurs, aménageurs, promoteurs et bailleurs font évoluer leurs modèles. Réunis au Salon de l'investissement immobilier (Simi) le 8 décembre à l'initiative de CDC Habitat, ils ont souligné la néce",
     "bf_tags": "Banque des Territoires",
     "bf_type": "Actualite",
     "bf_formulaire": "actu"
   },
   {
-    "bf_titre": "Élections : un décret met fin à la possibilité d'établir une procuration au dernier moment",
-    "bf_lien": "https://www.banquedesterritoires.fr/elections-un-decret-met-fin-la-possibilite-detablir-une-procuration-au-dernier-moment?pk_campaign=Flux%20RSS&pk_kwd=2026-12-13&pk_source=Actualit%C3%A9s%20Localtis&pk_medium=RSS",
+    "bf_titre": "Fonds d'investissement régionaux : des outils au service de la réindustrialisation",
+    "bf_lien": "https://www.banquedesterritoires.fr/fonds-dinvestissement-regionaux-des-outils-au-service-de-la-reindustrialisation?pk_campaign=Flux%20RSS&pk_kwd=2026-12-15&pk_source=Actualit%C3%A9s%20Localtis&pk_medium=RSS",
     "bf_categorie": "Finances",
-    "bf_description": "L'établissement des procurations électorales la veille ou le jour même du scrutin ne sera plus admis après le 1er avril prochain, donc pour la prochaine élection présidentielle. C'est ce que prévoit un décret \"relatif à l'élection du président de la République et au vote par procuration\", publié le ",
+    "bf_description": "Fin octobre, la région Provence-Alpes-Côte d’Azur a annoncé la transformation de son fonds de participation pour la reconquête industrielle (FPRI) en fonds souverain régional dédié à l’industrie. Cette évolution illustre le rôle croissant des régions dans le financement des entreprises et des filièr",
     "bf_tags": "Banque des Territoires",
     "bf_type": "Actualite",
     "bf_formulaire": "actu"
