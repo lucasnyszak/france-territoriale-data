@@ -1287,6 +1287,15 @@
     "bf_formulaire": "6"
   },
   {
+    "bf_titre": "Bâtiment biosourcé en Pays de la Loire : comment les collectivités vont vers la pratique ordinaire",
+    "bf_lien": "https://www.cerema.fr/fr/actualites/batiment-biosource-pays-loire-comment-collectivites-vont",
+    "bf_categorie": "Transitions",
+    "bf_description": "Publié le Vendredi 18 décembre 2026 Performances environnementales et énergétiques Cerema Biosourcés De la démarche militante à la routine publique : le nouveau cap régionalLongtemps cantonné à des initiatives isolées ou à l&#039;engagement militant de quelques pionniers, le recours aux matériaux bi",
+    "bf_tags": "CEREMA",
+    "bf_type": "Actualite",
+    "bf_formulaire": "actu"
+  },
+  {
     "bf_titre": "Le management de la mobilité et le changement de comportement : leviers clés des politiques publiques de mobilité",
     "bf_lien": "https://www.cerema.fr/fr/actualites/management-mobilite-changement-comportement-leviers-cles",
     "bf_categorie": "Transitions",
@@ -1323,11 +1332,20 @@
     "bf_formulaire": "actu"
   },
   {
-    "bf_titre": "De l'intention à l'action : comment les collectivités s'adaptent concrètement à un climat à +4°C",
-    "bf_lien": "https://www.cerema.fr/fr/actualites/intention-action-comment-collectivites-s-adaptent",
+    "bf_titre": "Qualité de l&#039;air pendant l&#039;épidémie de Covid-19",
+    "bf_lien": "https://librairie.ademe.fr/air/9864-qualite-de-l-air-pendant-l-epidemie-de-covid-19.html",
     "bf_categorie": "Transitions",
-    "bf_description": "Publié le Jeudi 17 décembre 2026 Stratégies, résilience et projets de transition, Aménager avec la biodiversité, Solutions d&#039;adaptation des bâtiments au changement climatique, Participation citoyenne et association des parties prenantes Macouria Guyane Les impacts du changement climatique sont ",
-    "bf_tags": "CEREMA",
+    "bf_description": "&lt;p&gt;Lors de la pandémie de Covid-19, les politiques de confinement mises en œuvre à partir de mars 2020 ont profondément modifié les comportements individuels, l’organisation du travail et la mobilité, entraînant des variations inédites des émissions polluantes.&lt;/p&gt; &lt;p&gt;Le projet Loc",
+    "bf_tags": "ADEME - Librairie",
+    "bf_type": "Actualite",
+    "bf_formulaire": "actu"
+  },
+  {
+    "bf_titre": "Récit final d&#039;expérience : soutien à la démarche d&#039;éco-responsabilité du festival Terres du Son",
+    "bf_lien": "https://librairie.ademe.fr/economie-circulaire-et-dechets/9863-recit-final-d-experience-soutien-a-la-demarche-d-eco-responsabilite-du-festival-terres-du-son.html",
+    "bf_categorie": "Transitions",
+    "bf_description": "&lt;p&gt;Ce document constitue la synthèse finale d&#039;une démarche pionnière menée sur trois ans au sein du festival Terres du Son par NF Études, avec le soutien de l&#039;ADEME. L&#039;objectif central était de transformer un événement culturel en un véritable laboratoire d&#039;application des ",
+    "bf_tags": "ADEME - Librairie",
     "bf_type": "Actualite",
     "bf_formulaire": "actu"
   },
@@ -1354,24 +1372,6 @@
     "bf_lien": "https://librairie.ademe.fr/energies/9859-exigences-concernant-la-vente-en-ligne.html",
     "bf_categorie": "Transitions",
     "bf_description": "&lt;p&gt;&lt;span style=&quot;font-size:11pt;&quot;&gt;&lt;span style=&quot;font-size:10pt;&quot;&gt;Ce guide informe d&#039;une manière fiable et concise sur les exigences concernant la vente en ligne.&lt;/span&gt;&lt;/span&gt;&lt;/p&gt; &lt;p&gt;&lt;span style=&quot;font-size:11pt;&quot;&gt;&lt;sp",
-    "bf_tags": "ADEME - Librairie",
-    "bf_type": "Actualite",
-    "bf_formulaire": "actu"
-  },
-  {
-    "bf_titre": "Exigences concernant l&#039;affichage de l&#039;étiquette énergie en magasin",
-    "bf_lien": "https://librairie.ademe.fr/energies/9858-exigences-concernant-l-affichage-de-l-etiquette-energie-en-magasin.html",
-    "bf_categorie": "Transitions",
-    "bf_description": "&lt;p&gt;Ce guide informe d&#039;une manière fiable et concise sur les exigences concernant la vente en magasin.&lt;/p&gt; &lt;p&gt;Tout appareil consommateur d&#039;énergie proposé à la vente sur une boutique en ligne doit être accompagné d&#039;une étiquette énergie et d&#039;une fiche d&#039;info",
-    "bf_tags": "ADEME - Librairie",
-    "bf_type": "Actualite",
-    "bf_formulaire": "actu"
-  },
-  {
-    "bf_titre": "Réalisation d&#039;un bilan des émissions de gaz à effet de serre dans le secteur hôtellerie-restauration",
-    "bf_lien": "https://librairie.ademe.fr/changement-climatique/9857-realisation-d-un-bilan-des-emissions-de-gaz-a-effet-de-serre-dans-le-secteur-hotellerie-restauration-9791029727634.html",
-    "bf_categorie": "Transitions",
-    "bf_description": "&lt;p&gt;En 2022, le secteur du tourisme en France, étroitement lié a celui de l&#039;hôtellerie, des cafés et de la restauration (HCR), a généré 97 millions de tonnes équivalent CO2, soit 11% de l&#039;inventaire national des émissions de gaz à effet de serre (GES). Si certaines entreprises du sect",
     "bf_tags": "ADEME - Librairie",
     "bf_type": "Actualite",
     "bf_formulaire": "actu"
